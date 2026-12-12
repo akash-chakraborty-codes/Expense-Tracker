@@ -33,7 +33,7 @@ function sum(arr){
     }
     return total
 }
-const op=document.querySelector('.op')
+const op=document.querySelector('#total')
 table.addEventListener('click', (e) => {
 
     if (e.target.classList.contains('state_btn')) {
