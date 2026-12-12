@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Regular Expense Tracker</h1>
+        <nav><button class="adding">Add</button></nav>
+    </header>
+
+    <body>
+        <main>
+            <table id="myTable">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Cost</th>
+                        <th>Date</th>
+                        <th>State</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><input type="text" list="suggestions">
+                            <datalist id="suggestions">
+                                <option value="Burger"></option>
+                                <option value="Pizza"></option>
+                                <option value="Biryani"></option>
+                                <option value="Kebab"></option>
+                                <option value="Chicken Roll"></option>
+                            </datalist>
+                        </td>
+                        
+                        <td><input type="number"></td>
+                        <td><input type="date"></td>
+                        <td><button class="state_btn">Save</button></td>
+                    </tr>
+
+                </tbody>
+            </table>
+            <div class="sum">
+                <h2>Total Expenses</h2>
+                <span id="total">₹0</span>
+            </div>
+            
+        </main>
+    </body>
+</body>
+
+</html>

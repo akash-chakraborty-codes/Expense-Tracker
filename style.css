@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f6fc;
+    color: #252b48;
+    min-height: 100vh;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(120deg, #252b48, #414b7c);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+    padding: 25px;
+    color: white;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+    text-align: center;
+    font-size: 28px;
+    letter-spacing: 1px;
+}
+
+/* NAVIGATION */
+
+nav {
+    position: absolute;
+    right: 30px;
+    display: flex;
+    align-items: center;
+}
+
+/* ADD BUTTON */
+
+.adding {
+    cursor: pointer;
+    padding: 11px 22px;
+    border-radius: 8px;
+    border: none;
+    background: #8b5cf6;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    transition: 0.3s ease;
+}
+
+.adding:hover {
+    transform: translateY(-3px);
+    background: #a78bfa;
+    box-shadow: 0 5px 15px rgba(139, 92, 246, 0.35);
+}
+
+/* TABLE CONTAINER */
+
+.table-container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 45px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(37, 43, 72, 0.08);
+    overflow-x: auto;
+}
+
+/* TABLE */
+
+#myTable {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: inherit;
+}
+
+#myTable th {
+    background: #252b48;
+    color: white;
+    padding: 17px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+#myTable th:first-child {
+    border-radius: 8px 0 0 0;
+}
+
+#myTable th:last-child {
+    border-radius: 0 8px 0 0;
+}
+
+#myTable td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #e9eaf1;
+}
+
+#myTable tbody tr {
+    transition: background 0.2s ease;
+}
+
+#myTable tbody tr:nth-child(even) {
+    background: #f8f8fc;
+}
+
+#myTable tbody tr:hover {
+    background: #eeeaff;
+}
+
+/* INPUT FIELDS */
+
+#myTable input {
+    width: 90%;
+    padding: 11px;
+    border: 1px solid #d6d8e5;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    background: white;
+    transition: 0.3s ease;
+}
+
+#myTable input:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.12);
+}
+
+/* SAVE BUTTON */
+
+.state_btn {
+    background: #16a085;
+    color: white;
+    border: none;
+    padding: 9px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.state_btn:hover {
+    background: #117a65;
+    transform: scale(1.05);
+}
+
+/* DELETE BUTTON */
+
+.delete-btn {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 9px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+    transform: scale(1.05);
+}
+
+/* TOTAL EXPENSE SECTION */
+
+.sum {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: inherit;
+    margin: 30px auto;
+    width: fit-content;
+    min-width: 280px;
+    padding: 22px 40px;
+    background: linear-gradient(120deg, #252b48, #414b7c);
+    color: white;
+    border-radius: 12px;
+    font-size: 21px;
+    font-weight: 700;
+    box-shadow: 0 5px 20px rgba(37, 43, 72, 0.2);
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 650px) {
+
+    header {
+        padding: 20px 10px;
+    }
+
+    h1 {
+        font-size: 19px;
+    }
+
+    nav {
+        position: static;
+        margin-left: 12px;
+    }
+
+    .adding {
+        padding: 9px 12px;
+        font-size: 12px;
+    }
+
+    .table-container {
+        width: 95%;
+        padding: 10px;
+    }
+
+    #myTable th,
+    #myTable td {
+        padding: 10px 5px;
+        font-size: 12px;
+    }
+
+    #myTable input {
+        width: 100%;
+        padding: 7px;
+        font-size: 12px;
+    }
+
+    .sum {
+        font-size: 17px;
+    }
+}
+.sum {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 90%;
+    max-width: 1100px;
+    margin: 25px auto 40px;
+    padding: 25px 35px;
+
+    background: linear-gradient(120deg, #252b48, #414b7c);
+    color: white;
+
+    border-radius: 14px;
+    font-family: 'Segoe UI', sans-serif;
+
+    box-shadow: 0 6px 20px rgba(37, 43, 72, 0.18);
+}
+
+.sum h2 {
+    font-size: 18px;
+    font-weight: 500;
+    color: #d1d5f0;
+}
+
+.sum span {
+    font-size: 28px;
+    font-weight: 700;
+    color: #a78bfa;
+}
